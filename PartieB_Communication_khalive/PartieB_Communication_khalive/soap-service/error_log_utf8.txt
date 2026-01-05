@@ -1,0 +1,51 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< data_center:td1_soa_soap >----------------------
+[INFO] Building td1_soa_soap 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.4:run (default-cli) > test-compile @ td1_soa_soap >>>
+[INFO] 
+[INFO] --- jaxb2:3.1.0:xjc (xjc) @ td1_soa_soap ---
+[INFO] Ignored given or default xjbSources [C:\PROJET-2025-2026\td1-sao-rest-and soa\PartieB_Communication\soap-service\src\main\xjb], since it is not an existent file or directory.
+[INFO] No changes detected in schema or binding files - skipping JAXB generation.
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ td1_soa_soap ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ td1_soa_soap ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 39 source files with javac [debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/PROJET-2025-2026/td1-sao-rest-and soa/PartieB_Communication/soap-service/src/main/java/data_center/td1_soa_soap/config/WebServiceConfig.java:[55,16] cannot find symbol
+  symbol:   method setMarshaller(org.springframework.oxm.jaxb.Jaxb2Marshaller)
+  location: variable adapter of type org.springframework.ws.server.endpoint.adapter.DefaultMethodEndpointAdapter
+[ERROR] /C:/PROJET-2025-2026/td1-sao-rest-and soa/PartieB_Communication/soap-service/src/main/java/data_center/td1_soa_soap/config/WebServiceConfig.java:[56,16] cannot find symbol
+  symbol:   method setUnmarshaller(org.springframework.oxm.jaxb.Jaxb2Marshaller)
+  location: variable adapter of type org.springframework.ws.server.endpoint.adapter.DefaultMethodEndpointAdapter
+[INFO] 2 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  13.920 s
+[INFO] Finished at: 2025-12-25T13:09:55-12:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project td1_soa_soap: Compilation failure: Compilation failure: 
+[ERROR] /C:/PROJET-2025-2026/td1-sao-rest-and soa/PartieB_Communication/soap-service/src/main/java/data_center/td1_soa_soap/config/WebServiceConfig.java:[55,16] cannot find symbol
+[ERROR]   symbol:   method setMarshaller(org.springframework.oxm.jaxb.Jaxb2Marshaller)
+[ERROR]   location: variable adapter of type org.springframework.ws.server.endpoint.adapter.DefaultMethodEndpointAdapter
+[ERROR] /C:/PROJET-2025-2026/td1-sao-rest-and soa/PartieB_Communication/soap-service/src/main/java/data_center/td1_soa_soap/config/WebServiceConfig.java:[56,16] cannot find symbol
+[ERROR]   symbol:   method setUnmarshaller(org.springframework.oxm.jaxb.Jaxb2Marshaller)
+[ERROR]   location: variable adapter of type org.springframework.ws.server.endpoint.adapter.DefaultMethodEndpointAdapter
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
